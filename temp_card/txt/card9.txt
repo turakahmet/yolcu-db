@@ -69,7 +69,7 @@ Anlamı:Ey Rabbim! Benim ilmimi artır.</card>
 <card>Görsel:https://raw.githubusercontent.com/turakahmet/yolcu-db/refs/heads/main/temp_card/img/card9_/muminun9798.jpg
 Başlık:Mü'minun Suresi 97-98. Ayet
 Türkçe Okunuşu: Rabbi e’ûżu bike min hemezâti-şşeyâtîn(i). Ve e’ûżu bike rabbi en yahdurûn(i)
-Anlamı:Ey Rabbim! Benim ilmimi artır.</card>
+Anlamı: Rabbim! Şeytanların vesvese ve tahriklerinden sana sığınırım. Onların yanımda bulunup beni tesir altına almalarından da sana sığınırım!</card>
 
 <card>Görsel:https://raw.githubusercontent.com/turakahmet/yolcu-db/refs/heads/main/temp_card/img/card9_/muminun109.jpg
 Başlık:Mü'minun Suresi 109. Ayet
